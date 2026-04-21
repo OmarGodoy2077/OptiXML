@@ -1,0 +1,37 @@
+/* AG-Grid must be imported before Tailwind directives */
+@import 'ag-grid-community/styles/ag-grid.css';
+@import 'ag-grid-community/styles/ag-theme-quartz.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: #0a0a0a;
+}
+
+/* Override AG-Grid to match dark neutral theme */
+.ag-theme-quartz-dark {
+  --ag-background-color: #111111;
+  --ag-header-background-color: #1a1a1a;
+  --ag-odd-row-background-color: #161616;
+  --ag-row-hover-color: #1f2937;
+  --ag-border-color: #262626;
+  --ag-header-foreground-color: #d1d5db;
+  --ag-foreground-color: #e5e7eb;
+  --ag-font-size: 13px;
+  --ag-row-height: 40px;
+  --ag-header-height: 40px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #171717; }
+::-webkit-scrollbar-thumb { background: #404040; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #5f5f5f; }
